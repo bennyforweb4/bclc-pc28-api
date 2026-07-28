@@ -1,0 +1,24 @@
+{
+  "name": "bclc-pc28-api",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Standalone JavaScript API that collects BCLC Keno nextdraw results and converts them to Canadian PC28.",
+  "main": "src/server.js",
+  "keywords": [
+    "bclc",
+    "keno",
+    "pc28",
+    "canada28",
+    "nodejs",
+    "api"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  }
+}
